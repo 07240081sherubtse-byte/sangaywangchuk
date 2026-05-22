@@ -1,0 +1,115 @@
+:root {
+            --dark-bg: #1A202C;
+            --accent-blue: #5D8ACD;
+            --text-gold: #C5A059;
+            --light-overlay: rgba(255, 255, 255, 0.9);
+        }
+
+        /* Navbar Styling */
+        .navbar {
+            background-color: var(--dark-bg);
+            padding: 1.5rem 2rem;
+        }
+
+        .navbar-brand {
+            font-family: 'Playfair Display', serif;
+            color: #fff;
+            font-size: 1.2rem;
+        }
+
+        .nav-link {
+            color: #CBD5E0;
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            margin: 0 10px;
+            letter-spacing: 1px;
+        }
+
+        .nav-link.active {
+            color: var(--text-gold);
+            border-bottom: 2px solid var(--text-gold);
+        }
+
+        .btn-book {
+            background-color: var(--accent-blue);
+            color: white;
+            border-radius: 30px;
+            padding: 10px 25px;
+            font-weight: 400;
+        }
+
+        /* Hero Section */
+        .hero-container {
+            background: linear-gradient(to bottom, #f9fbfc, #f7f8f8);
+            border-radius: 20px;
+            box-shadow: rgb(56, 56, 56);
+            margin: 20px;
+            padding: 60px 40px;
+            position: relative;
+            min-height: 60vh;
+            display: flex;
+            align-items: center;
+        }
+    
+
+        .hero-content {
+            max-width: 600px;
+            z-index: 2;
+        }
+
+
+        h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 3rem;
+            color: var(--dark-bg);
+            margin-bottom: 1.5rem;
+        }
+
+        .hero-text {
+            color: #4A5568;
+            font-size: 1.1rem;
+            line-height: 1.8;
+            margin-bottom: 2.5rem;
+        }
+
+        .btn-find {
+            background-color: var(--accent-blue);
+            color: white;
+            padding: 15px 40px;
+            border-radius: 40px;
+            font-size: 1.2rem;
+            text-decoration: none;
+            font-weight: bold;
+            box-shadow: 0 4px 15px rgba(93, 138, 205, 0.3);
+        }
+
+        /* Feature Cards */
+        .feature-box {
+            background: white;
+            border-radius: 15px;
+            padding: 20px;
+            margin-top: -50px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            transition: 0.3s;
+        }
+
+        .feature-box:hover {
+            transform: translateY(-10px);
+        }
+
+        .icon-circle {
+            width: 50px;
+            height: 50px;
+            background: #f0f0f0;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 15px;
+        }
+
+        h5 {
+            font-weight: 700;
+            font-size: 1rem;
+            text-transform: uppercase;
+        }
